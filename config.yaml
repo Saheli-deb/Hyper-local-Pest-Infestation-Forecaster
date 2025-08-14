@@ -1,0 +1,13 @@
+farm:
+  lat: 23.5000
+  lon: 88.4000
+  epsg: 32644          # change to your UTM zone
+  pixel_size_m: 10.0
+
+paths:
+  raw: data/raw
+  aligned: data/aligned
+
+thresholds:
+  red: 0.7
+  amber: 0.5

@@ -1,0 +1,11 @@
+numpy
+rasterio
+requests
+xarray
+rioxarray
+scipy
+pillow
+pyyaml
+streamlit
+folium
+tensorflow==2.15.*
